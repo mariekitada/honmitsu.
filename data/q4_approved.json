@@ -1,0 +1,26 @@
+{
+  "status": "approved by Marie 2026-12-16",
+  "options": [
+    {
+      "label": "最近出版された本",
+      "min_year": 2024,
+      "matching_books": 31
+    },
+    {
+      "label": "比較的新しい本",
+      "min_year": 2021,
+      "matching_books": 57
+    },
+    {
+      "label": "幅広い年代の本",
+      "min_year": 2016,
+      "matching_books": 88
+    },
+    {
+      "label": "特にこだわらない",
+      "min_year": null,
+      "matching_books": 120
+    }
+  ],
+  "strict_filter": false
+}

@@ -1,0 +1,4 @@
+# Flet：画面部品とユーザー操作を扱う。
+flet==1.1.4
+# Flet Desktop：デスクトップ画面を起動する。
+flet-desktop==1.1.4

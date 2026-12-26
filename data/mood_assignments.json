@@ -1,0 +1,1384 @@
+{
+  "status": "editorial review completed locally; integration pending",
+  "basis": "Saved staged descriptions; no new external factual verification",
+  "titles": [
+    "ほっとひと息つきたい",
+    "物語に夢中になりたい",
+    "自分と向き合いたい",
+    "人をもっと理解したい",
+    "知的好奇心を満たしたい",
+    "学びを力に変えたい"
+  ],
+  "assignments": {
+    "9784022650597": [
+      "自分と向き合いたい",
+      "人をもっと理解したい"
+    ],
+    "9784022650085": [
+      "物語に夢中になりたい"
+    ],
+    "9784043878024": [
+      "ほっとひと息つきたい"
+    ],
+    "9784488803018": [
+      "自分と向き合いたい",
+      "人をもっと理解したい"
+    ],
+    "9784041064290": [
+      "物語に夢中になりたい"
+    ],
+    "9784150125066": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784309422763": [
+      "物語に夢中になりたい",
+      "自分と向き合いたい"
+    ],
+    "9784041054895": [
+      "物語に夢中になりたい"
+    ],
+    "9784488029081": [
+      "物語に夢中になりたい"
+    ],
+    "9784065401880": [
+      "自分と向き合いたい",
+      "人をもっと理解したい"
+    ],
+    "9784167915544": [
+      "ほっとひと息つきたい",
+      "人をもっと理解したい"
+    ],
+    "9784065358542": [
+      "物語に夢中になりたい"
+    ],
+    "9784041014516": [
+      "人をもっと理解したい"
+    ],
+    "9784041026557": [
+      "物語に夢中になりたい"
+    ],
+    "9784591169711": [],
+    "9784101061412": [
+      "ほっとひと息つきたい"
+    ],
+    "9784101269337": [
+      "自分と向き合いたい",
+      "人をもっと理解したい"
+    ],
+    "9784150124342": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784167911300": [
+      "自分と向き合いたい"
+    ],
+    "9784296121045": [
+      "自分と向き合いたい"
+    ],
+    "9784065154830": [],
+    "9784088704531": [],
+    "9784088808727": [
+      "物語に夢中になりたい"
+    ],
+    "9784098501809": [
+      "物語に夢中になりたい"
+    ],
+    "9784757506206": [
+      "物語に夢中になりたい"
+    ],
+    "9784065334874": [
+      "自分と向き合いたい"
+    ],
+    "9784091883681": [],
+    "9784088807232": [
+      "物語に夢中になりたい"
+    ],
+    "9784041205570": [
+      "物語に夢中になりたい"
+    ],
+    "9784065207833": [],
+    "9784065383353": [
+      "人をもっと理解したい"
+    ],
+    "9784063886900": [
+      "物語に夢中になりたい"
+    ],
+    "9784098700295": [
+      "物語に夢中になりたい"
+    ],
+    "9784047357181": [
+      "ほっとひと息つきたい"
+    ],
+    "9784047301535": [
+      "物語に夢中になりたい"
+    ],
+    "9784065105863": [],
+    "9784088820118": [
+      "ほっとひと息つきたい"
+    ],
+    "9784864687751": [
+      "ほっとひと息つきたい",
+      "人をもっと理解したい"
+    ],
+    "9784088460611": [
+      "ほっとひと息つきたい",
+      "人をもっと理解したい"
+    ],
+    "9784480075444": [],
+    "9784480074829": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784480072184": [
+      "自分と向き合いたい",
+      "人をもっと理解したい"
+    ],
+    "9784908736216": [
+      "人をもっと理解したい"
+    ],
+    "9784641151406": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784641151291": [
+      "人をもっと理解したい"
+    ],
+    "9784480075093": [
+      "人をもっと理解したい"
+    ],
+    "9784762822803": [
+      "学びを力に変えたい"
+    ],
+    "9784641151338": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784121507556": [
+      "自分と向き合いたい"
+    ],
+    "9784004316541": [
+      "人をもっと理解したい"
+    ],
+    "9784641222533": [
+      "学びを力に変えたい"
+    ],
+    "9784641222540": [],
+    "9784788960428": [],
+    "9784004320258": [
+      "学びを力に変えたい"
+    ],
+    "9784121022387": [
+      "人をもっと理解したい"
+    ],
+    "9784121026033": [
+      "自分と向き合いたい"
+    ],
+    "9784569849782": [
+      "人をもっと理解したい"
+    ],
+    "9784385162546": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784296118366": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784534056092": [
+      "学びを力に変えたい"
+    ],
+    "9784492532706": [
+      "学びを力に変えたい"
+    ],
+    "9784532110017": [
+      "学びを力に変えたい"
+    ],
+    "9784807918119": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784478115282": [
+      "学びを力に変えたい"
+    ],
+    "9784296128075": [
+      "学びを力に変えたい"
+    ],
+    "9784532359119": [
+      "学びを力に変えたい"
+    ],
+    "9784478004593": [
+      "人をもっと理解したい"
+    ],
+    "9784822259754": [
+      "学びを力に変えたい"
+    ],
+    "9784820728245": [
+      "人をもっと理解したい",
+      "学びを力に変えたい"
+    ],
+    "9784532357856": [
+      "学びを力に変えたい"
+    ],
+    "9784622076513": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784413036238": [
+      "学びを力に変えたい"
+    ],
+    "9784480067685": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784480097460": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784006003234": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784344981881": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784065378380": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784140817049": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784480064196": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784480689818": [
+      "自分と向き合いたい"
+    ],
+    "9784007610530": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784121026729": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784794218780": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784102159729": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784150503765": [],
+    "9784309467887": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784150505387": [
+      "学びを力に変えたい"
+    ],
+    "9784822289607": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784101035413": [
+      "自分と向き合いたい"
+    ],
+    "9784492762394": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784480815828": [
+      "学びを力に変えたい"
+    ],
+    "9784295016366": [
+      "学びを力に変えたい"
+    ],
+    "9784839988302": [
+      "学びを力に変えたい"
+    ],
+    "9784492531129": [],
+    "9784761270438": [
+      "学びを力に変えたい"
+    ],
+    "9784814400195": [
+      "学びを力に変えたい"
+    ],
+    "9784873119359": [
+      "学びを力に変えたい"
+    ],
+    "9784890855278": [
+      "学びを力に変えたい"
+    ],
+    "9784757160668": [
+      "学びを力に変えたい"
+    ],
+    "9784334039868": [
+      "学びを力に変えたい"
+    ],
+    "9784815615666": [
+      "学びを力に変えたい"
+    ],
+    "9784873115658": [
+      "学びを力に変えたい"
+    ],
+    "9784478022214": [
+      "学びを力に変えたい"
+    ],
+    "9784883191550": [
+      "学びを力に変えたい"
+    ],
+    "9784478108536": [
+      "学びを力に変えたい"
+    ],
+    "9784297147662": [
+      "学びを力に変えたい"
+    ],
+    "9784478017210": [
+      "人をもっと理解したい"
+    ],
+    "9784862763563": [
+      "学びを力に変えたい"
+    ],
+    "9784296115877": [
+      "学びを力に変えたい"
+    ],
+    "9784140814789": [
+      "自分と向き合いたい"
+    ],
+    "9784296003051": [
+      "学びを力に変えたい"
+    ],
+    "9784048690669": [
+      "ほっとひと息つきたい"
+    ],
+    "9784781916163": [],
+    "9784492315705": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784798100234": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784621306772": [
+      "学びを力に変えたい"
+    ],
+    "9784296124558": [],
+    "9784314011532": [
+      "知的好奇心を満たしたい"
+    ],
+    "9784422101347": [
+      "人をもっと理解したい"
+    ],
+    "9784041112595": [
+      "学びを力に変えたい"
+    ]
+  },
+  "review": [
+    {
+      "isbn": "9784043878024",
+      "mood": "ほっとひと息つきたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784167915544",
+      "mood": "ほっとひと息つきたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784591169711",
+      "mood": "ほっとひと息つきたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784101061412",
+      "mood": "ほっとひと息つきたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784167911300",
+      "mood": "ほっとひと息つきたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784065334874",
+      "mood": "ほっとひと息つきたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784047357181",
+      "mood": "ほっとひと息つきたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784088820118",
+      "mood": "ほっとひと息つきたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784864687751",
+      "mood": "ほっとひと息つきたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784088460611",
+      "mood": "ほっとひと息つきたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480064196",
+      "mood": "ほっとひと息つきたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784048690669",
+      "mood": "ほっとひと息つきたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784041064290",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784041054895",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784065358542",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784041026557",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784088808727",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784098501809",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784757506206",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784088807232",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784041205570",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784063886900",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784098700295",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784047301535",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784022650085",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784309422763",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784488029081",
+      "mood": "物語に夢中になりたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784022650597",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784488803018",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784065401880",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784101269337",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784167911300",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784296121045",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784065334874",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480072184",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784641151291",
+      "mood": "自分と向き合いたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784641151338",
+      "mood": "自分と向き合いたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784121507556",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784121026033",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480067685",
+      "mood": "自分と向き合いたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784480689818",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784150503765",
+      "mood": "自分と向き合いたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784101035413",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784140814789",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784309422763",
+      "mood": "自分と向き合いたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784022650597",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784043878024",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784488803018",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784041064290",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784041054895",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784065401880",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784167915544",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784041014516",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784101269337",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784065154830",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784088807232",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784065383353",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784047357181",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784088820118",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784864687751",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784088460611",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480072184",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784908736216",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784641151291",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480075093",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784004316541",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784121022387",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784478004593",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784492531129",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784478017210",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784314011532",
+      "mood": "人をもっと理解したい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784422101347",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784569849782",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784820728245",
+      "mood": "人をもっと理解したい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784150125066",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784150124342",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784091883681",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784641151338",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784807918119",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784622076513",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480067685",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480097460",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784006003234",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784344981881",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784065378380",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784140817049",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480064196",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784794218780",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784492315705",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784798100234",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784314011532",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784007610530",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784121026729",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784102159729",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784309467887",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784822289607",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784641151406",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784385162546",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480074829",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784492762394",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784296118366",
+      "mood": "知的好奇心を満たしたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784101061412",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784088704531",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784065207833",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784065105863",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784480075444",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784641151291",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784762822803",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784641151338",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784641222533",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784004320258",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784534056092",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784532110017",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784807918119",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784478115282",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784296128075",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784532359119",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784822259754",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784413036238",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784150505387",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784480815828",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784761270438",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784814400195",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784890855278",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784757160668",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784334039868",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784815615666",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784873115658",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784478022214",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784478108536",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784862763563",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784296115877",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784296003051",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784781916163",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784621306772",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784296124558",
+      "mood": "学びを力に変えたい",
+      "accepted": false,
+      "origin": "A",
+      "basis": "Saved synopsis does not establish sufficiently direct fit for this mood"
+    },
+    {
+      "isbn": "9784041112595",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "A",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784295016366",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784839988302",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784873119359",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784883191550",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784297147662",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784492532706",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784820728245",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    },
+    {
+      "isbn": "9784532357856",
+      "mood": "学びを力に変えたい",
+      "accepted": true,
+      "origin": "selective catalog review",
+      "basis": "Saved synopsis supports central reading intent"
+    }
+  ],
+  "counts": {
+    "自分と向き合いたい": 14,
+    "人をもっと理解したい": 20,
+    "物語に夢中になりたい": 15,
+    "ほっとひと息つきたい": 8,
+    "知的好奇心を満たしたい": 26,
+    "学びを力に変えたい": 34
+  },
+  "unassigned": 13
+}

@@ -1,0 +1,70 @@
+{
+    "小説": {
+        "subgenres": [
+            "ミステリー・サスペンス",
+            "ホラー",
+            "ファンタジー・冒険",
+            "SF",
+            "恋愛",
+            "青春・人間ドラマ",
+            "文学・社会派"
+        ],
+        "publication_basis": "first_published_year"
+    },
+    "漫画": {
+        "subgenres": [
+            "ファンタジー・冒険",
+            "アクション・バトル",
+            "日常・コメディ",
+            "恋愛",
+            "青春・人間ドラマ",
+            "スポーツ",
+            "ミステリー・サスペンス"
+        ],
+        "publication_basis": "first_published_year"
+    },
+    "心理学": {
+        "subgenres": [
+            "心理学入門",
+            "認知心理学",
+            "社会心理学",
+            "発達心理学",
+            "臨床心理学",
+            "性格・行動心理学"
+        ],
+        "publication_basis": "published_date"
+    },
+    "ビジネス・経済": {
+        "subgenres": [
+            "経済学",
+            "マーケティング",
+            "経営・戦略",
+            "金融・投資",
+            "人事・組織",
+            "起業・イノベーション"
+        ],
+        "publication_basis": "published_date"
+    },
+    "教養": {
+        "subgenres": [
+            "歴史",
+            "哲学・思想",
+            "社会・文化",
+            "自然科学",
+            "地球・環境",
+            "科学技術"
+        ],
+        "publication_basis": "published_date"
+    },
+    "学習・スキル": {
+        "subgenres": [
+            "プログラミング",
+            "AI・データ分析",
+            "IT・デジタルスキル",
+            "語学",
+            "コミュニケーション",
+            "仕事術・学習法"
+        ],
+        "publication_basis": "published_date"
+    }
+}

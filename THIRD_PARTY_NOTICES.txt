@@ -1,0 +1,59 @@
+honmitsu. v1.0.0
+第三者提供データ・使用技術について
+
+【書籍情報・参考情報】
+
+openBD
+https://openbd.jp/
+
+Google Books API
+https://developers.google.com/books
+
+国立国会図書館サーチ
+https://ndlsearch.ndl.go.jp/
+
+出版書誌データベース
+https://www.books.or.jp/
+
+版元ドットコム
+https://www.hanmoto.com/
+
+各出版社・書店の公開情報
+
+【書影】
+
+openBD、Google Books、各出版社・書店等が
+提供する外部画像URLを参照しています。
+書影に関する権利は各権利者に帰属します。
+
+【実行環境・使用技術】
+
+Python
+https://www.python.org/
+Python Software Foundation License
+
+Flet / Flet Desktop
+https://flet.dev/
+Apache License 2.0
+
+Material Icons
+https://fonts.google.com/icons
+Apache License 2.0
+
+【指定フォント】
+
+Noto Sans JP
+Noto Serif JP
+Playfair Display
+SIL Open Font License 1.1
+
+Yu Gothic（游ゴシック）
+OS提供フォント
+
+【制作情報】
+
+制作者：Marie Kitada
+バージョン：1.0.0
+
+【補足】
+この一覧は使用技術と参照元の概要です。個別の書影の利用許諾やライセンス全文の確認を代替するものではありません。
