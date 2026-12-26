@@ -279,7 +279,6 @@ Potential improvements for future releases include:
 - Exploring Django and PostgreSQL for a web-based version
 - Refining tag classification criteria and granularity, particularly for overlapping concepts such as learning and learning methods
 - Tag normalization and improved recommendation accuracy
-- Japanese and English language support
 - Expanded test coverage
 
 These features and improvements are under consideration for future releases and are not part of v1.0.0.
