@@ -1,5 +1,7 @@
 # honmitsu. — 本、みつけた。
 
+**日本語** | [English](README_EN.md)
+
 ![Python](https://img.shields.io/badge/Python-3.15.0-3776AB)
 ![Flet](https://img.shields.io/badge/Flet-1.1.4-7952B3)
 ![Version](https://img.shields.io/badge/Version-1.0.0-8C927A)
